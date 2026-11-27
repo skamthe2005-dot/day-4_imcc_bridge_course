@@ -1,5 +1,6 @@
 import grade
 import datetime
+import threading
 class student:
     def __init__(self,roll_no,name,marks):
         self.roll_no=roll_no
@@ -45,5 +46,10 @@ s1=student(30,"shivam",20)
 # print("grades :",s1.calculate_grade(s1.set_marks(60)))
 # # print(s1.__marks)
 # s1.display()
-s1.report()
+t1=threading.Thread(target=s1.report())
+t1.start()
+t1.join()
+print("program ended")
+
+
         
