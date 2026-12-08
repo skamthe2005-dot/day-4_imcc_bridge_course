@@ -5,11 +5,10 @@
 # NameError	Using an undefined variable name	print(total) when total was never defined
 # KeyError	Accessing a missing dictionary key	{"name": "A"}["age"]
 
-
+marks=int(input("enter marks :"))
 try:
-    a=10
-    b=0
-    print("result",10/3)
+    if marks >100 or marks <0:
+        raise ValueError("enter valid marks")
 except :
     print("write appropriate diviser")
 
